@@ -1,0 +1,16 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "file-analyzer": {
+      "type": "local",
+      "command": [
+        "/home/sohail/MCP/mcpvenv/bin/python",
+        "/home/sohail/MCP/full_mcp.py"
+      ]
+    },
+    "hf-mcp": {
+      "type": "remote",
+      "url": "https://huggingface.co/mcp?login"
+    }
+  }
+}
